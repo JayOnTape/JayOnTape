@@ -1,18 +1,12 @@
-# Hi, I'm Jay. 👋
+### 📓 Projects
 
-I'm an **Unreal Engine Developer** working with Blueprints and transitioning into C++. I create games, recreate games, and contribute to games, crazy right?
-
----
-
-### 🎮 Projects
-
-* **Renegade** - Founder & Lead Developer
+* **⛏️ Renegade** - Lead Developer
   * A recreation of *Fortnite Battle Royale* (Chapter 1: Season 5) built in Unreal Engine 5.5.
-  * [Join the Discord](https://discord.gg/FKG2BJBc9e)
+  * [Join the Discord →](https://discord.gg/FKG2BJBc9e)
 
-* **Meteor** - Developer
-  * A Fortnite fan game based on Chapter 1: Season 3 built in Unreal Engine 5.4.
-  * [Join the Discord](https://discord.gg/hVUjmMCWYh)
+* **☄️ Meteor** - Developer
+  * A Fortnite fan-game based on Chapter 1: Season 3 built in Unreal Engine 5.4.
+  * [Join the Discord →](https://discord.gg/hVUjmMCWYh)
 
 ---
 
