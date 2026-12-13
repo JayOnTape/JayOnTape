@@ -8,13 +8,14 @@
   * A Fortnite fan-game based on Chapter 1: Season 3 built in Unreal Engine 5.4.
   * [Join the Discord →](https://discord.gg/hVUjmMCWYh)
 
+* 👀 More will be revealed in time.
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Engine and Utilities
 
-* **Engine:** Unreal Engine 4 & 5
-* **Scripting:** Blueprints *(Learning C++)*
-* **Version Control:** Git, GitHub
+* **Game Engine:** [Unreal Engine 🧊](https://www.unrealengine.com/)
+* **Code Editor:** [VSCodium 🪸](https://github.com/VSCodium/vscodium)
+* **Version Control:** [Git 🐈](https://git-scm.com/)
 
 ---
 
